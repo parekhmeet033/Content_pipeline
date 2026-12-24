@@ -14,8 +14,9 @@ ContentNova/
 
 ## Setup
 
-1. Install dependencies:
+1. From the repository root, install the root, backend, and frontend dependencies:
    ```
+   npm install
    npm run install:all
    ```
 2. Create the database (adjust for your Postgres install):
@@ -32,8 +33,9 @@ ContentNova/
    ```
    cd backend && npx prisma migrate dev
    ```
-5. Start both servers:
+5. Return to the repository root and start both servers:
    ```
+   cd ..
    npm run dev
    ```
    Backend: http://localhost:5000 · Frontend: http://localhost:5173
